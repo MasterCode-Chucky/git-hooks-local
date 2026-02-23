@@ -1,0 +1,2 @@
+#!/bin/sh
+echo Thanks for committing to this repository. $GIT_AUTHOR_NAME, you rock!

@@ -1,0 +1,11 @@
+#!/bin/sh
+regex='@company\.com$'
+email=$GIT_AUTHOR_EMAIL
+
+if [[ $email =~ $regex ]]; then
+  echo Your email $email satisfies git policy.
+  exit 0
+else
+    echo Your email $email does not satisfy git policy. Please use an email address that ends with @company.com.
+  exit 1
+fi
